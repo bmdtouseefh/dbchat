@@ -1,10 +1,11 @@
 import React from "react";
 
+import ChatbotLayout from "@/components/chatInput";
+
 const Home = () => {
   return (
-    <div>
-      Home
-      <div> Prettier </div>
+    <div className="">
+      <ChatbotLayout />
     </div>
   );
 };
